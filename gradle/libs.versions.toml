@@ -1,8 +1,8 @@
 [versions]
-agp = "9.3.1"
-compose-compiler = "2.4.10"
-ksp = "2.3.10"
-hilt = "2.60.1"
+agp = "9.5.3"
+compose-compiler = "2.5.0"
+ksp = "2.3.15"
+hilt = "2.61"
 androidx-hilt = "1.4.0"
 activity = "1.13.0"
 core = "1.19.0"
